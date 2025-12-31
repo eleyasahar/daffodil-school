@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Daffodil Academy Portal",
+  "description": "A comprehensive school management system for Daffodil Academy (Nursery to 8th) featuring role-based access for Admin, Teachers, and Parents, progress reporting, fee tracking, and automated reminders.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
